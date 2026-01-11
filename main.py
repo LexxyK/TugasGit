@@ -108,3 +108,5 @@ for kode_lokasi, data in data_panen.items():
         "| Jagung:", jagung,
         "| Status:", kondisi
     )
+
+print("Selesai")
